@@ -1,5 +1,5 @@
 crewai==0.152.0
-langchain==0.2.0
+langchain==0.3.30
 pyyaml>=6.0
 openai>=1,<2
 gitpython>=3.1
